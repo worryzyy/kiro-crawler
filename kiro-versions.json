@@ -1,9 +1,19 @@
 {
-  "lastUpdated": "2026-12-01T06:28:48.103Z",
+  "lastUpdated": "2026-12-03T04:37:29.161Z",
   "platforms": {
     "macOS (ARM64)": {
-      "currentRelease": "1.6.8",
+      "currentRelease": "1.6.32",
       "releases": [
+        {
+          "version": "1.6.32",
+          "updateTo": {
+            "version": "1.6.32",
+            "pub_date": "2026-12-02",
+            "notes": "Kiro-dmg-darwin-arm64-1.6.32",
+            "name": "Kiro-dmg-darwin-arm64-1.6.32",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/darwin-arm64/signed/1.6.32/kiro-ide-1.6.32-stable-darwin-arm64.dmg"
+          }
+        },
         {
           "version": "1.6.8",
           "updateTo": {
@@ -968,8 +978,18 @@
       "error": null
     },
     "macOS (x64)": {
-      "currentRelease": "1.6.8",
+      "currentRelease": "1.6.32",
       "releases": [
+        {
+          "version": "1.6.32",
+          "updateTo": {
+            "version": "1.6.32",
+            "pub_date": "2026-12-02",
+            "notes": "Kiro-dmg-darwin-x64-1.6.32",
+            "name": "Kiro-dmg-darwin-x64-1.6.32",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/darwin-x64/signed/1.6.32/kiro-ide-1.6.32-stable-darwin-x64.dmg"
+          }
+        },
         {
           "version": "1.6.8",
           "updateTo": {
@@ -1934,8 +1954,18 @@
       "error": null
     },
     "Windows (x64)": {
-      "currentRelease": "1.6.8",
+      "currentRelease": "1.6.32",
       "releases": [
+        {
+          "version": "1.6.32",
+          "updateTo": {
+            "version": "1.6.32",
+            "pub_date": "2026-12-02",
+            "notes": "Kiro-win32-x64-user-1.6.32",
+            "name": "Kiro-win32-x64-user-1.6.32",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/win32-x64/signed/1.6.32/kiro-ide-1.6.32-stable-win32-x64.exe"
+          }
+        },
         {
           "version": "1.6.8",
           "updateTo": {
@@ -2900,8 +2930,38 @@
       "error": null
     },
     "Linux (x64 DEB)": {
-      "currentRelease": "1.6.8",
+      "currentRelease": "1.6.32",
       "releases": [
+        {
+          "version": "1.6.32",
+          "updateTo": {
+            "version": "1.6.32",
+            "pub_date": "2026-12-02",
+            "notes": "Kiro-linux-x64-deb-1.6.32",
+            "name": "Kiro-linux-x64-deb-1.6.32",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.6.32/deb/certificate.pem"
+          }
+        },
+        {
+          "version": "1.6.32",
+          "updateTo": {
+            "version": "1.6.32",
+            "pub_date": "2026-12-02",
+            "notes": "Kiro-linux-x64-deb-1.6.32",
+            "name": "Kiro-linux-x64-deb-1.6.32",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.6.32/deb/kiro-ide-1.6.32-stable-linux-x64.deb"
+          }
+        },
+        {
+          "version": "1.6.32",
+          "updateTo": {
+            "version": "1.6.32",
+            "pub_date": "2026-12-02",
+            "notes": "Kiro-linux-x64-deb-1.6.32",
+            "name": "Kiro-linux-x64-deb-1.6.32",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.6.32/deb/signature.bin"
+          }
+        },
         {
           "version": "1.6.8",
           "updateTo": {
@@ -5786,8 +5846,38 @@
       "error": null
     },
     "Linux (x64)": {
-      "currentRelease": "1.6.8",
+      "currentRelease": "1.6.32",
       "releases": [
+        {
+          "version": "1.6.32",
+          "updateTo": {
+            "version": "1.6.32",
+            "pub_date": "2026-12-02",
+            "notes": "Kiro-linux-x64-1.6.32",
+            "name": "Kiro-linux-x64-1.6.32",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.6.32/tar/certificate.pem"
+          }
+        },
+        {
+          "version": "1.6.32",
+          "updateTo": {
+            "version": "1.6.32",
+            "pub_date": "2026-12-02",
+            "notes": "Kiro-linux-x64-1.6.32",
+            "name": "Kiro-linux-x64-1.6.32",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.6.32/tar/kiro-ide-1.6.32-stable-linux-x64.tar.gz"
+          }
+        },
+        {
+          "version": "1.6.32",
+          "updateTo": {
+            "version": "1.6.32",
+            "pub_date": "2026-12-02",
+            "notes": "Kiro-linux-x64-1.6.32",
+            "name": "Kiro-linux-x64-1.6.32",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.6.32/tar/signature.bin"
+          }
+        },
         {
           "version": "1.6.8",
           "updateTo": {
