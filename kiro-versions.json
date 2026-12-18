@@ -1,9 +1,19 @@
 {
-  "lastUpdated": "2026-12-16T06:54:06.416Z",
+  "lastUpdated": "2026-12-18T01:14:13.155Z",
   "platforms": {
     "macOS (ARM64)": {
-      "currentRelease": "1.7.43",
+      "currentRelease": "1.7.54",
       "releases": [
+        {
+          "version": "1.7.54",
+          "updateTo": {
+            "version": "1.7.54",
+            "pub_date": "2026-12-17",
+            "notes": "Kiro-dmg-darwin-arm64-1.7.54",
+            "name": "Kiro-dmg-darwin-arm64-1.7.54",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/darwin-arm64/signed/1.7.54/kiro-ide-1.7.54-stable-darwin-arm64.dmg"
+          }
+        },
         {
           "version": "1.7.43",
           "updateTo": {
@@ -1018,8 +1028,18 @@
       "error": null
     },
     "macOS (x64)": {
-      "currentRelease": "1.7.43",
+      "currentRelease": "1.7.54",
       "releases": [
+        {
+          "version": "1.7.54",
+          "updateTo": {
+            "version": "1.7.54",
+            "pub_date": "2026-12-17",
+            "notes": "Kiro-dmg-darwin-x64-1.7.54",
+            "name": "Kiro-dmg-darwin-x64-1.7.54",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/darwin-x64/signed/1.7.54/kiro-ide-1.7.54-stable-darwin-x64.dmg"
+          }
+        },
         {
           "version": "1.7.43",
           "updateTo": {
@@ -2034,8 +2054,18 @@
       "error": null
     },
     "Windows (x64)": {
-      "currentRelease": "1.7.43",
+      "currentRelease": "1.7.54",
       "releases": [
+        {
+          "version": "1.7.54",
+          "updateTo": {
+            "version": "1.7.54",
+            "pub_date": "2026-12-17",
+            "notes": "Kiro-win32-x64-user-1.7.54",
+            "name": "Kiro-win32-x64-user-1.7.54",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/win32-x64/signed/1.7.54/kiro-ide-1.7.54-stable-win32-x64.exe"
+          }
+        },
         {
           "version": "1.7.43",
           "updateTo": {
@@ -3050,8 +3080,38 @@
       "error": null
     },
     "Linux (x64 DEB)": {
-      "currentRelease": "1.7.43",
+      "currentRelease": "1.7.54",
       "releases": [
+        {
+          "version": "1.7.54",
+          "updateTo": {
+            "version": "1.7.54",
+            "pub_date": "2026-12-17",
+            "notes": "Kiro-linux-x64-deb-1.7.54",
+            "name": "Kiro-linux-x64-deb-1.7.54",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.7.54/deb/certificate.pem"
+          }
+        },
+        {
+          "version": "1.7.54",
+          "updateTo": {
+            "version": "1.7.54",
+            "pub_date": "2026-12-17",
+            "notes": "Kiro-linux-x64-deb-1.7.54",
+            "name": "Kiro-linux-x64-deb-1.7.54",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.7.54/deb/kiro-ide-1.7.54-stable-linux-x64.deb"
+          }
+        },
+        {
+          "version": "1.7.54",
+          "updateTo": {
+            "version": "1.7.54",
+            "pub_date": "2026-12-17",
+            "notes": "Kiro-linux-x64-deb-1.7.54",
+            "name": "Kiro-linux-x64-deb-1.7.54",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.7.54/deb/signature.bin"
+          }
+        },
         {
           "version": "1.7.43",
           "updateTo": {
@@ -6086,8 +6146,38 @@
       "error": null
     },
     "Linux (x64)": {
-      "currentRelease": "1.7.43",
+      "currentRelease": "1.7.54",
       "releases": [
+        {
+          "version": "1.7.54",
+          "updateTo": {
+            "version": "1.7.54",
+            "pub_date": "2026-12-17",
+            "notes": "Kiro-linux-x64-1.7.54",
+            "name": "Kiro-linux-x64-1.7.54",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.7.54/tar/certificate.pem"
+          }
+        },
+        {
+          "version": "1.7.54",
+          "updateTo": {
+            "version": "1.7.54",
+            "pub_date": "2026-12-17",
+            "notes": "Kiro-linux-x64-1.7.54",
+            "name": "Kiro-linux-x64-1.7.54",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.7.54/tar/kiro-ide-1.7.54-stable-linux-x64.tar.gz"
+          }
+        },
+        {
+          "version": "1.7.54",
+          "updateTo": {
+            "version": "1.7.54",
+            "pub_date": "2026-12-17",
+            "notes": "Kiro-linux-x64-1.7.54",
+            "name": "Kiro-linux-x64-1.7.54",
+            "url": "https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.7.54/tar/signature.bin"
+          }
+        },
         {
           "version": "1.7.43",
           "updateTo": {
